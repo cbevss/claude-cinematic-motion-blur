@@ -1,0 +1,16 @@
+{
+  "name": "remotion-temporal-motion-blur",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "stills": "remotion still src/index.jsx Sharp out/sharp.png --frame=10 && remotion still src/index.jsx CanvasBlur out/canvas-blur.png --frame=10 && remotion still src/index.jsx CameraBlur out/camera-blur.png --frame=10 && remotion still src/index.jsx CameraBlurShifted out/camera-blur-shifted.png --frame=10",
+    "subframes": "remotion render src/index.jsx Oversampled out/sub --sequence --image-format=png --frames=128-207 --concurrency=2"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.551",
+    "@remotion/motion-blur": "4.0.551",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "remotion": "4.0.551"
+  }
+}

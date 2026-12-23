@@ -1,0 +1,9 @@
+{
+  "film": {"angle": 180, "position": "CENTER", "note": "Default for live-action-like shots."},
+  "crisp-action": {"angle": 90, "position": "CENTER", "note": "Spray, debris, sport: detail stays readable, motion turns choppier."},
+  "stutter": {"angle": 45, "position": "CENTER", "note": "Deliberate staccato look."},
+  "readable-ui": {"angle": 90, "position": "CENTER", "note": "Moving type and interface elements that must stay legible."},
+  "smear": {"angle": 360, "position": "CENTER", "note": "Whip transitions and dreamlike passages."},
+  "flicker-free-24-on-50hz": {"angle": 172.8, "position": "CENTER", "note": "Match a 1/50 s plate shot under 50 Hz light."},
+  "flicker-free-24-on-60hz": {"angle": 144, "position": "CENTER", "note": "Match a 1/60 s plate shot under 60 Hz light."}
+}

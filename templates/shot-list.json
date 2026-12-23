@@ -1,0 +1,12 @@
+{
+  "fps": 24,
+  "width_px": 1920,
+  "shutter_angle": 180,
+  "shots": [
+    {"id": "010-hero-orbit", "speed_px_per_frame": 14, "max_blur_px": 12},
+    {"id": "020-whip-to-product", "frame_widths_per_second": 3.0, "shutter_angle": 270},
+    {"id": "030-lifestyle-pan", "frame_widths_per_second": 0.25, "camera_pan": true},
+    {"id": "040-price-title-slide", "speed_px_per_frame": 60, "shutter_angle": 90, "max_blur_px": 8},
+    {"id": "050-splash-insert", "speed_px_per_frame": 80, "shutter_angle": 45}
+  ]
+}
